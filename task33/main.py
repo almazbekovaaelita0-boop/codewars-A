@@ -1,0 +1,46 @@
+class Flowers:  
+    def __init__(self, name, color, price):    
+        self.name = name  
+        self.color = color 
+        self.price = price 
+
+    #Getter
+    def get_name(self):  
+        return self.name 
+
+    def get_color(self):
+        return self.get_color 
+
+    def get_price(self):  
+        return self.price   
+
+    #Setter
+    def set_name(self, name):   
+        self.name = name
+
+    def set_color(self, color):
+            self.color = color 
+
+    def set_price(self, price):
+         if price > 0:
+              self.price = price 
+         else: 
+              print("цена должна быть больше нуля!") 
+    #Действие 
+    def show_info(self):
+         print("Цветок:", self.name)
+         print("Цвет:", self.color)
+         print("Цена:", self.price) 
+
+
+flower = Flowers("Ликорис","синий",140)
+
+print(flower.get_name())
+print(flower.get_color())
+print(flower.get_price()) 
+
+flower.set_name("роза")
+flower.set_color("красный")
+flower.set_price(200) 
+
+flower.show_info()
