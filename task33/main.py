@@ -1,3 +1,5 @@
+#1-class
+
 class Flowers:  
     def __init__(self, name, color, price):    
         self.name = name  
@@ -44,3 +46,29 @@ flower.set_color("красный")
 flower.set_price(200) 
 
 flower.show_info()
+
+
+
+#2-classe
+
+class Branch: 
+     def __init__(self, name, employees):
+        self._name = name 
+        self._employees = employees 
+
+     #Getter
+     def get_employees(self):
+          return self._employees
+
+     #Setter
+     def set_employees(self, employees):
+          if employees > 0:
+               self._employees = employees
+          else:
+               print("Ошибка!")
+
+
+branch = Branch("Бишкек", 20)
+print(branch.get_employees())
+branch.set_employees(33)
+print(branch.get_employees())
