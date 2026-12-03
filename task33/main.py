@@ -72,3 +72,30 @@ branch = Branch("Бишкек", 20)
 print(branch.get_employees())
 branch.set_employees(33)
 print(branch.get_employees())
+
+
+
+#Задача 3
+
+class User:
+     def __init__(self, name, age):
+         self.__name = name 
+         self.__age = age 
+
+#Getter 
+def get_age(self):
+     return self.__age
+
+#Setter
+def set_age(self, age):
+     if age >= 20:
+          self.__age = age 
+     else: 
+          print("Возраст должен быть не менее 20!")
+
+user = User("Aelita", 20)
+print(user.get_age())
+user.set_age(30)
+print(user.get_age())
+user.set_age(10)
+
