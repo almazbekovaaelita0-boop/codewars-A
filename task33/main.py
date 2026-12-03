@@ -1,4 +1,4 @@
-#1-class
+#Задача 1
 
 class Flowers:  
     def __init__(self, name, color, price):    
@@ -49,7 +49,7 @@ flower.show_info()
 
 
 
-#2-classe
+#Задача 2
 
 class Branch: 
      def __init__(self, name, employees):
