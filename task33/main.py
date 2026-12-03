@@ -49,3 +49,26 @@ flower.show_info()
 
 
 
+#Задача 2
+
+class Branch:
+    def __init__(self, name, employees):
+        self._name = name
+        self._employees = employees
+
+#Getter
+def get_employees(self):
+    return self._employees
+
+#Setter
+def set_employees(self, employees):
+    if employees > 0:
+        self._employees = employees
+    else:
+        print("Ошибка!")
+
+
+branch = Branch("Бишкек", 20)
+print(branch.get_employees())
+branch.set_employees(33)
+print(branch.get_employees())
